@@ -1,0 +1,12 @@
+site_name: Real Estate Aggregator Docs
+site_description: Dokumentacja projektu agregującego oferty nieruchomości
+repo_url: https://github.com/kamil-wyszynski/real_estate
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Database Schema: db-schema.md
+  - Scraper: scraper.md
+plugins:
+  - search
