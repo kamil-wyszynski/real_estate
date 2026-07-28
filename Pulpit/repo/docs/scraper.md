@@ -1,0 +1,3 @@
+# Scraper
+
+Instrukcja uruchomienia lokalnego.
